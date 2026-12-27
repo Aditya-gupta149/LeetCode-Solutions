@@ -49,6 +49,7 @@ My C++/Java solutions to Data Structures and Algorithms problems on LeetCode.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0151-reverse-words-in-a-string](https://github.com/Aditya-gupta149/LeetCode-Solutions/tree/main/0151-reverse-words-in-a-string/) | Medium |
+| [2243-calculate-digit-sum-of-a-string](https://github.com/Aditya-gupta149/LeetCode-Solutions/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
 ## Combinatorics
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -73,4 +74,8 @@ My C++/Java solutions to Data Structures and Algorithms problems on LeetCode.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1201-ugly-number-iii](https://github.com/Aditya-gupta149/LeetCode-Solutions/tree/main/1201-ugly-number-iii/) | Medium |
+## Simulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2243-calculate-digit-sum-of-a-string](https://github.com/Aditya-gupta149/LeetCode-Solutions/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
 <!---LeetCode Topics End-->
