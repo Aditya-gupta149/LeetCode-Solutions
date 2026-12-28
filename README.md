@@ -12,6 +12,7 @@ My C++/Java solutions to Data Structures and Algorithms problems on LeetCode.
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Aditya-gupta149/LeetCode-Solutions/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/Aditya-gupta149/LeetCode-Solutions/tree/main/3105-longest-strictly-increasing-or-strictly-decreasing-subarray/) | Easy |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Aditya-gupta149/LeetCode-Solutions/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Aditya-gupta149/LeetCode-Solutions/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -78,4 +79,8 @@ My C++/Java solutions to Data Structures and Algorithms problems on LeetCode.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Aditya-gupta149/LeetCode-Solutions/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
+## Prefix Sum
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Aditya-gupta149/LeetCode-Solutions/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 <!---LeetCode Topics End-->
