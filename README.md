@@ -13,6 +13,7 @@ My C++/Java solutions to Data Structures and Algorithms problems on LeetCode.
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/Aditya-gupta149/LeetCode-Solutions/tree/main/3105-longest-strictly-increasing-or-strictly-decreasing-subarray/) | Easy |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Aditya-gupta149/LeetCode-Solutions/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Aditya-gupta149/LeetCode-Solutions/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/Aditya-gupta149/LeetCode-Solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/Aditya-gupta149/LeetCode-Solutions/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
@@ -44,10 +45,12 @@ My C++/Java solutions to Data Structures and Algorithms problems on LeetCode.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Aditya-gupta149/LeetCode-Solutions/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/Aditya-gupta149/LeetCode-Solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/Aditya-gupta149/LeetCode-Solutions/tree/main/0001-two-sum/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/Aditya-gupta149/LeetCode-Solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -81,6 +84,7 @@ My C++/Java solutions to Data Structures and Algorithms problems on LeetCode.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Aditya-gupta149/LeetCode-Solutions/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/Aditya-gupta149/LeetCode-Solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |
