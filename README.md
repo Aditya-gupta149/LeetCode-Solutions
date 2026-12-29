@@ -11,6 +11,7 @@ My C++/Java solutions to Data Structures and Algorithms problems on LeetCode.
 | [0931-minimum-falling-path-sum](https://github.com/Aditya-gupta149/LeetCode-Solutions/tree/main/0931-minimum-falling-path-sum/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Aditya-gupta149/LeetCode-Solutions/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/Aditya-gupta149/LeetCode-Solutions/tree/main/3105-longest-strictly-increasing-or-strictly-decreasing-subarray/) | Easy |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Aditya-gupta149/LeetCode-Solutions/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Aditya-gupta149/LeetCode-Solutions/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/Aditya-gupta149/LeetCode-Solutions/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Dynamic Programming
@@ -18,6 +19,7 @@ My C++/Java solutions to Data Structures and Algorithms problems on LeetCode.
 | ------- | ------- |
 | [0064-minimum-path-sum](https://github.com/Aditya-gupta149/LeetCode-Solutions/tree/main/0064-minimum-path-sum/) | Medium |
 | [0931-minimum-falling-path-sum](https://github.com/Aditya-gupta149/LeetCode-Solutions/tree/main/0931-minimum-falling-path-sum/) | Medium |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Aditya-gupta149/LeetCode-Solutions/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -83,4 +85,20 @@ My C++/Java solutions to Data Structures and Algorithms problems on LeetCode.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/Aditya-gupta149/LeetCode-Solutions/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
+## Bit Manipulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Aditya-gupta149/LeetCode-Solutions/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
+## Graph Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Aditya-gupta149/LeetCode-Solutions/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
+## Topological Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Aditya-gupta149/LeetCode-Solutions/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
+## Bitmask
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Aditya-gupta149/LeetCode-Solutions/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 <!---LeetCode Topics End-->
