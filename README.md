@@ -10,6 +10,7 @@ My C++/Java solutions to Data Structures and Algorithms problems on LeetCode.
 | [0064-minimum-path-sum](https://github.com/Aditya-gupta149/LeetCode-Solutions/tree/main/0064-minimum-path-sum/) | Medium |
 | [0931-minimum-falling-path-sum](https://github.com/Aditya-gupta149/LeetCode-Solutions/tree/main/0931-minimum-falling-path-sum/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Aditya-gupta149/LeetCode-Solutions/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Aditya-gupta149/LeetCode-Solutions/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/Aditya-gupta149/LeetCode-Solutions/tree/main/3105-longest-strictly-increasing-or-strictly-decreasing-subarray/) | Easy |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Aditya-gupta149/LeetCode-Solutions/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Aditya-gupta149/LeetCode-Solutions/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
@@ -50,11 +51,13 @@ My C++/Java solutions to Data Structures and Algorithms problems on LeetCode.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/Aditya-gupta149/LeetCode-Solutions/tree/main/0001-two-sum/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Aditya-gupta149/LeetCode-Solutions/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/Aditya-gupta149/LeetCode-Solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0151-reverse-words-in-a-string](https://github.com/Aditya-gupta149/LeetCode-Solutions/tree/main/0151-reverse-words-in-a-string/) | Medium |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Aditya-gupta149/LeetCode-Solutions/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Aditya-gupta149/LeetCode-Solutions/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
 ## Combinatorics
 | Problem Name | Difficulty |
@@ -105,4 +108,8 @@ My C++/Java solutions to Data Structures and Algorithms problems on LeetCode.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Aditya-gupta149/LeetCode-Solutions/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
+## Counting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Aditya-gupta149/LeetCode-Solutions/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 <!---LeetCode Topics End-->
