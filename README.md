@@ -30,6 +30,7 @@ My C++/Java solutions to Data Structures and Algorithms problems on LeetCode.
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0319-bulb-switcher](https://github.com/Aditya-gupta149/LeetCode-Solutions/tree/main/0319-bulb-switcher/) | Medium |
 | [1201-ugly-number-iii](https://github.com/Aditya-gupta149/LeetCode-Solutions/tree/main/1201-ugly-number-iii/) | Medium |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Aditya-gupta149/LeetCode-Solutions/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
 ## Two Pointers
@@ -118,4 +119,8 @@ My C++/Java solutions to Data Structures and Algorithms problems on LeetCode.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0278-first-bad-version](https://github.com/Aditya-gupta149/LeetCode-Solutions/tree/main/0278-first-bad-version/) | Easy |
+## Brainteaser
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0319-bulb-switcher](https://github.com/Aditya-gupta149/LeetCode-Solutions/tree/main/0319-bulb-switcher/) | Medium |
 <!---LeetCode Topics End-->
