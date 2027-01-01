@@ -40,6 +40,7 @@ My C++/Java solutions to Data Structures and Algorithms problems on LeetCode.
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0278-first-bad-version](https://github.com/Aditya-gupta149/LeetCode-Solutions/tree/main/0278-first-bad-version/) | Easy |
 | [1201-ugly-number-iii](https://github.com/Aditya-gupta149/LeetCode-Solutions/tree/main/1201-ugly-number-iii/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Aditya-gupta149/LeetCode-Solutions/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 ## Sorting
@@ -113,4 +114,8 @@ My C++/Java solutions to Data Structures and Algorithms problems on LeetCode.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Aditya-gupta149/LeetCode-Solutions/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
+## Interactive
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0278-first-bad-version](https://github.com/Aditya-gupta149/LeetCode-Solutions/tree/main/0278-first-bad-version/) | Easy |
 <!---LeetCode Topics End-->
