@@ -21,6 +21,7 @@ My C++/Java solutions to Data Structures and Algorithms problems on LeetCode.
 | ------- | ------- |
 | [0064-minimum-path-sum](https://github.com/Aditya-gupta149/LeetCode-Solutions/tree/main/0064-minimum-path-sum/) | Medium |
 | [0931-minimum-falling-path-sum](https://github.com/Aditya-gupta149/LeetCode-Solutions/tree/main/0931-minimum-falling-path-sum/) | Medium |
+| [2262-total-appeal-of-a-string](https://github.com/Aditya-gupta149/LeetCode-Solutions/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Aditya-gupta149/LeetCode-Solutions/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 ## Matrix
 | Problem Name | Difficulty |
@@ -55,6 +56,7 @@ My C++/Java solutions to Data Structures and Algorithms problems on LeetCode.
 | ------- | ------- |
 | [0001-two-sum](https://github.com/Aditya-gupta149/LeetCode-Solutions/tree/main/0001-two-sum/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Aditya-gupta149/LeetCode-Solutions/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
+| [2262-total-appeal-of-a-string](https://github.com/Aditya-gupta149/LeetCode-Solutions/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Aditya-gupta149/LeetCode-Solutions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/Aditya-gupta149/LeetCode-Solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## String
@@ -63,6 +65,7 @@ My C++/Java solutions to Data Structures and Algorithms problems on LeetCode.
 | [0151-reverse-words-in-a-string](https://github.com/Aditya-gupta149/LeetCode-Solutions/tree/main/0151-reverse-words-in-a-string/) | Medium |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Aditya-gupta149/LeetCode-Solutions/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Aditya-gupta149/LeetCode-Solutions/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
+| [2262-total-appeal-of-a-string](https://github.com/Aditya-gupta149/LeetCode-Solutions/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Aditya-gupta149/LeetCode-Solutions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Combinatorics
 | Problem Name | Difficulty |
